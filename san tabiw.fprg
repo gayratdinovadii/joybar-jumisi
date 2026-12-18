@@ -4,24 +4,33 @@
         <attribute name="name" value="san tabiw"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 03:19:20 "/>
+        <attribute name="saved" value="2026-12-18 03:33:42 "/>
         <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAyOjU3OjExICI7MjMyMQ=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjE5OjIwICI7MTsyNDI4"/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjMzOjQyICI7MzsyNDMy"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="jasirinSan, san" type="Integer" array="False" size=""/>
-            <assign variable="jasirinSan" expression="78"/>
+            <declare name="jasirinSan, san, urinis" type="Integer" array="False" size=""/>
+            <assign variable="jasirinSan" expression="99"/>
+            <assign variable="urinis" expression="1"/>
+            <output expression="&quot;sandi tap (1-100)&quot;" newline="True"/>
             <input variable="san"/>
-            <if expression="jasirinSan==san">
-                <then>
-                    <output expression="&quot;duris&quot;" newline="True"/>
-                </then>
-                <else>
-                    <output expression="&quot;qate' jasirin san:&quot; &amp; jasirinSan" newline="True"/>
-                </else>
-            </if>
+            <while expression="san != jasirinSan">
+                <assign variable="urinis" expression="urinis+1"/>
+                <if expression="jasirinSan &gt; san">
+                    <then>
+                        <output expression="&quot;ulken san ayt&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;ulken san ayt&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;sandi tap (1-100)&quot;" newline="True"/>
+                <input variable="san"/>
+                <output expression="&quot;urinis&quot; &amp; urinis" newline="True"/>
+            </while>
+            <output expression="&quot;taptin&quot;" newline="True"/>
         </body>
     </function>
 </flowgorithm>
